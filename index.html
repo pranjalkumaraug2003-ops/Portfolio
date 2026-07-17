@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pranjal Kumar — Software Developer</title>
+  <meta name="description" content="Pranjal Kumar — Software Developer. Full-stack engineer building production SaaS, real-time systems, and recommendation engines." />
+  <meta property="og:title" content="Pranjal Kumar — Software Developer" />
+  <meta property="og:description" content="Full-stack engineer building production SaaS, real-time systems, and recommendation engines." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#08090d" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2308090d'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='26' font-weight='700' fill='%236ee7ff' text-anchor='middle'%3EPK%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
+  <noscript>
+    <style>
+      .preloader, .cursor, .cursor-dot { display: none !important; }
+      [data-reveal], [data-lines] { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body data-theme="base">
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <div class="preloader__counter mono" id="preloaderCounter">00</div>
+      <div class="preloader__label mono">INITIALIZING PORTFOLIO_OS v2.0</div>
+      <div class="preloader__bar"><span id="preloaderBar"></span></div>
+    </div>
+  </div>
+
+  <!-- ============ CUSTOM CURSOR ============ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ============ GRAIN OVERLAY ============ -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__logo mono" data-cursor="hover">PK©2026</a>
+    <nav class="nav__links">
+      <a href="#about" class="nav__link mono" data-cursor="hover">About</a>
+      <a href="#experience" class="nav__link mono" data-cursor="hover">Experience</a>
+      <a href="#projects" class="nav__link mono" data-cursor="hover">Projects</a>
+      <a href="#contact" class="nav__link mono" data-cursor="hover">Contact</a>
+    </nav>
+    <div class="nav__clock mono" id="clock">--:--:-- IST</div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero" data-section-theme="base">
+      <canvas id="heroCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__meta mono">
+        <span>28.7041° N, 77.1025° E</span>
+        <span>NEW DELHI, IN</span>
+      </div>
+      <h1 class="hero__title">
+        <span class="hero__line"><span class="split" data-split>PRANJAL</span></span>
+        <span class="hero__line hero__line--indent"><span class="split" data-split>KUMAR</span></span>
+      </h1>
+      <div class="hero__sub">
+        <p class="hero__role mono" data-split>SOFTWARE DEVELOPER</p>
+        <p class="hero__tag" data-reveal>Building full-stack, production systems — from multi-tenant SaaS to real-time sync engines.</p>
+      </div>
+      <div class="hero__scroll mono" id="scrollHint">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section" id="about" data-section-theme="base">
+      <div class="section__head">
+        <span class="section__num mono">01</span>
+        <h2 class="section__title" data-split>ABOUT</h2>
+      </div>
+      <div class="about__grid">
+        <p class="about__lead" data-lines>
+          Computer Science undergraduate at DTU (2027) with hands-on experience shipping full-stack, production systems. Contributed core backend and frontend work to GymSync, a live multi-tenant SaaS platform handling real payments and hardware integrations.
+        </p>
+        <div class="about__facts">
+          <div class="fact" data-reveal>
+            <span class="fact__value mono" data-count="200">0</span><span class="fact__plus mono">+</span>
+            <span class="fact__label">DSA problems solved</span>
+          </div>
+          <div class="fact" data-reveal>
+            <span class="fact__value mono" data-count="3">0</span>
+            <span class="fact__label">Production projects shipped</span>
+          </div>
+          <div class="fact" data-reveal>
+            <span class="fact__value mono" data-count="2027">0</span>
+            <span class="fact__label">B.Tech CSE, DTU Delhi</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="experience section" id="experience" data-section-theme="gymsync">
+      <div class="section__head">
+        <span class="section__num mono">02</span>
+        <h2 class="section__title" data-split>EXPERIENCE</h2>
+      </div>
+      <div class="exp__card" data-reveal>
+        <div class="exp__top">
+          <div>
+            <h3 class="exp__company">GymSync</h3>
+            <p class="exp__role mono">FULL STACK DEVELOPER INTERN · MAY 2026 — PRESENT</p>
+          </div>
+          <a class="btn btn--magnetic mono" href="https://gym-sync.in" target="_blank" rel="noopener" data-cursor="hover">
+            <span class="btn__fill"></span><span class="btn__text">gym-sync.in ↗</span>
+          </a>
+        </div>
+        <ul class="exp__list">
+          <li data-reveal>Contributed to a multi-tenant SaaS platform for gym management, working across database schema design, REST API development, and frontend features using Next.js, React, TypeScript, and PostgreSQL.</li>
+          <li data-reveal>Worked on the platform's Razorpay payment integration — order creation, webhook signature verification, and a promo-code engine — supporting subscription billing.</li>
+          <li data-reveal>Built a hardware-integration layer for eSSL/ZKTeco biometric devices, working out an undocumented push protocol through on-site testing for live attendance tracking and access control.</li>
+          <li data-reveal>Helped secure the app with CSP, CSRF protection, rate limiting, and JWT-based authentication, and wrote up a public vulnerability-disclosure policy.</li>
+          <li data-reveal>Created an analytics dashboard showing revenue trends, renewal rates, and profit/loss for pricing and retention decisions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="projects" id="projects">
+      <div class="section__head section__head--pad">
+        <span class="section__num mono">03</span>
+        <h2 class="section__title" data-split>PROJECTS</h2>
+      </div>
+
+      <!-- GymSync -->
+      <article class="project" data-section-theme="gymsync" id="p-gymsync">
+        <div class="project__inner">
+          <div class="project__info">
+            <span class="project__index mono">P.01</span>
+            <h3 class="project__name" data-split>GymSync</h3>
+            <p class="project__type mono">MULTI-TENANT SAAS · GYM MANAGEMENT</p>
+            <p class="project__desc" data-reveal>A live SaaS platform running real gyms — payments, biometric attendance hardware, member management, and analytics, all in one system.</p>
+            <ul class="project__stack mono" data-reveal>
+              <li>Next.js</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Razorpay</li>
+            </ul>
+            <a class="btn btn--magnetic mono" href="https://gym-sync.in" target="_blank" rel="noopener" data-cursor="hover">
+              <span class="btn__fill"></span><span class="btn__text">VISIT LIVE ↗</span>
+            </a>
+          </div>
+          <div class="project__visual" data-parallax>
+            <div class="mock mock--gymsync">
+              <div class="mock__bar">
+                <span></span><span></span><span></span>
+                <em class="mono">gym-sync.in/dashboard</em>
+              </div>
+              <div class="mock__body">
+                <div class="mock__sidebar"><i></i><i class="on"></i><i></i><i></i><i></i></div>
+                <div class="mock__main">
+                  <div class="mock__stat-row">
+                    <div class="mock__stat"><b class="mono">128</b><small>MEMBERS</small><em>+12%</em></div>
+                    <div class="mock__stat"><b class="mono">82%</b><small>ACTIVE</small><em>+3%</em></div>
+                    <div class="mock__stat"><b class="mono">47</b><small>CHECK-INS</small><em class="live">● LIVE</em></div>
+                    <div class="mock__stat"><b class="mono">₹84K</b><small>REVENUE</small><em>+8%</em></div>
+                  </div>
+                  <div class="mock__row2">
+                    <div class="mock__chart">
+                      <span style="--h:40%"></span><span style="--h:65%"></span><span style="--h:50%"></span><span style="--h:80%"></span><span style="--h:60%"></span><span style="--h:92%"></span><span style="--h:75%"></span>
+                    </div>
+                    <div class="mock__checkins">
+                      <div class="ci"><i class="mono">RS</i><span><b>Rohit Sharma</b><small>2 min ago</small></span></div>
+                      <div class="ci"><i class="mono">AV</i><span><b>Anjali Verma</b><small>5 min ago</small></span></div>
+                      <div class="ci"><i class="mono">VS</i><span><b>Vikram Singh</b><small>12 min ago</small></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="mock__toast mono">✓ PAYMENT RECEIVED · ₹4,500</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- AlgoRythms -->
+      <article class="project" data-section-theme="algorythms" id="p-algorythms">
+        <div class="project__inner project__inner--flip">
+          <div class="project__info">
+            <span class="project__index mono">P.02</span>
+            <h3 class="project__name" data-split>AlgoRythms</h3>
+            <p class="project__type mono">REAL-TIME MUSIC DISCOVERY · SYNCED LISTENING</p>
+            <p class="project__desc" data-reveal>A microservice platform where friends listen in perfect sync — NTP-style clock synchronization, a hybrid ML recommendation engine, and a Redis-backed WebSocket layer.</p>
+            <ul class="project__stack mono" data-reveal>
+              <li>FastAPI</li><li>React</li><li>Redis</li><li>WebSockets</li><li>Docker</li><li>scikit-learn</li>
+            </ul>
+            <a class="btn btn--magnetic mono" href="https://algorythms-sepia.vercel.app" target="_blank" rel="noopener" data-cursor="hover">
+              <span class="btn__fill"></span><span class="btn__text">VISIT LIVE ↗</span>
+            </a>
+          </div>
+          <div class="project__visual" data-parallax>
+            <div class="mock mock--algorythms">
+              <div class="mock__glow mock__glow--tl"></div>
+              <div class="mock__glow mock__glow--br"></div>
+              <div class="mock__nav">
+                <span class="mock__logo"><i>♪</i>AlgoRythms</span>
+                <span class="mock__pill mono">GET STARTED</span>
+              </div>
+              <div class="mock__hero">
+                <h4>Discover Music<br /><em>That Moves You</em></h4>
+                <p>Personalized recommendations tuned to your unique taste.</p>
+                <span class="mock__pill mock__pill--solid mono">START DISCOVERING →</span>
+              </div>
+              <div class="mock__wave" id="waveViz">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- RainCheck -->
+      <article class="project" data-section-theme="raincheck" id="p-raincheck">
+        <div class="project__inner">
+          <div class="project__info">
+            <span class="project__index mono">P.03</span>
+            <h3 class="project__name" data-split>RainCheck</h3>
+            <p class="project__type mono">WEATHER &amp; AQI DASHBOARD</p>
+            <p class="project__desc" data-reveal>Full-stack weather and air-quality app — live OpenWeatherMap and WAQI data, interactive maps, and persistent user profiles with saved cities.</p>
+            <ul class="project__stack mono" data-reveal>
+              <li>React</li><li>Node.js</li><li>MongoDB</li><li>OpenLayers</li><li>Tailwind</li>
+            </ul>
+            <a class="btn btn--magnetic mono" href="https://github.com/pranjalkumaraug2003-ops" target="_blank" rel="noopener" data-cursor="hover">
+              <span class="btn__fill"></span><span class="btn__text">VIEW PROJECT ↗</span>
+            </a>
+          </div>
+          <div class="project__visual" data-parallax>
+            <div class="mock mock--raincheck">
+              <div class="mock__topbar mono">
+                <span>◉ NEW DELHI, IN</span>
+                <span class="mock__searchpill">SEARCH CITY…</span>
+              </div>
+              <div class="mock__weather">
+                <div class="mock__now">
+                  <div class="mock__temp mono">24°</div>
+                  <p class="mock__cond">Light Rain · Feels like 26°</p>
+                </div>
+                <div class="mock__cloudwrap">
+                  <div class="mock__cloud"></div>
+                  <div class="rain"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+              </div>
+              <div class="mock__chips mono">
+                <span>AQI 156</span><span>HUMIDITY 68%</span><span>WIND 12 KM/H</span>
+              </div>
+              <div class="mock__hours">
+                <div class="hr mono"><small>14:00</small><i></i><b>25°</b></div>
+                <div class="hr mono"><small>15:00</small><i></i><b>25°</b></div>
+                <div class="hr mono"><small>16:00</small><i></i><b>24°</b></div>
+                <div class="hr mono"><small>17:00</small><i></i><b>23°</b></div>
+                <div class="hr mono"><small>18:00</small><i></i><b>22°</b></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ SKILLS RAIL ============ -->
+    <section class="skills" id="skills" data-section-theme="base">
+      <div class="skills__pin">
+        <div class="section__head">
+          <span class="section__num mono">04</span>
+          <h2 class="section__title" data-split>ARSENAL</h2>
+          <span class="skills__counter mono" id="skillsCounter">01 / 06</span>
+        </div>
+        <div class="ring-stage">
+          <div class="ring" id="skillsRing">
+            <article class="sp">
+              <span class="sp__ghost mono">01</span>
+              <p class="sp__cat mono">SYS.LANGUAGES</p>
+              <h3>Languages</h3>
+              <div class="sp__chips">
+                <span>C</span><span>C++</span><span>JavaScript</span><span>TypeScript</span><span>Python</span><span>SQL</span>
+              </div>
+            </article>
+            <article class="sp">
+              <span class="sp__ghost mono">02</span>
+              <p class="sp__cat mono">SYS.INTERFACE</p>
+              <h3>Frontend</h3>
+              <div class="sp__chips">
+                <span>React.js</span><span>Next.js</span><span>Tailwind CSS</span><span>HTML5 / CSS3</span><span>Vite</span>
+              </div>
+            </article>
+            <article class="sp">
+              <span class="sp__ghost mono">03</span>
+              <p class="sp__cat mono">SYS.CORE</p>
+              <h3>Backend</h3>
+              <div class="sp__chips">
+                <span>Node.js</span><span>Express.js</span><span>FastAPI</span><span>REST APIs</span><span>WebSockets</span>
+              </div>
+            </article>
+            <article class="sp">
+              <span class="sp__ghost mono">04</span>
+              <p class="sp__cat mono">SYS.STORAGE</p>
+              <h3>Databases</h3>
+              <div class="sp__chips">
+                <span>PostgreSQL</span><span>Prisma ORM</span><span>MongoDB</span><span>MySQL</span><span>Redis</span>
+              </div>
+            </article>
+            <article class="sp">
+              <span class="sp__ghost mono">05</span>
+              <p class="sp__cat mono">SYS.DEPLOY</p>
+              <h3>Cloud &amp; Tools</h3>
+              <div class="sp__chips">
+                <span>Git</span><span>Docker</span><span>Vercel</span><span>Supabase</span><span>Razorpay</span><span>Render</span>
+              </div>
+            </article>
+            <article class="sp">
+              <span class="sp__ghost mono">06</span>
+              <p class="sp__cat mono">SYS.INTELLIGENCE</p>
+              <h3>ML &amp; Agentic AI</h3>
+              <div class="sp__chips">
+                <span>Recommender Systems</span><span>SVD</span><span>k-NN</span><span>Claude Code</span><span>Cursor</span><span>Antigravity</span>
+              </div>
+            </article>
+          </div>
+          <div class="ring-floor" aria-hidden="true"></div>
+        </div>
+        <div class="skills__progressbar"><i id="skillsBar"></i></div>
+        <p class="skills__hint mono">SCROLL TO ROTATE ⟳</p>
+      </div>
+    </section>
+
+    <!-- ============ TRAJECTORY TIMELINE ============ -->
+    <section class="journey section" id="journey" data-section-theme="base">
+      <div class="section__head">
+        <span class="section__num mono">05</span>
+        <h2 class="section__title" data-split>TRAJECTORY</h2>
+      </div>
+      <div class="tl" id="tl">
+        <div class="tl__line"><i id="tlProgress"></i></div>
+
+        <div class="tl__item" data-side="left">
+          <span class="tl__year mono">2023</span>
+          <div class="tl__card">
+            <h4>Joined DTU</h4>
+            <p>Started B.Tech in Computer Science &amp; Engineering at Delhi Technological University.</p>
+          </div>
+        </div>
+
+        <div class="tl__item" data-side="right">
+          <span class="tl__year mono">2024</span>
+          <div class="tl__card">
+            <h4>First Full-Stack Ship</h4>
+            <p>Built and deployed RainCheck — a live weather &amp; AQI dashboard with maps, auth, and saved cities.</p>
+          </div>
+        </div>
+
+        <div class="tl__item" data-side="left">
+          <span class="tl__year mono">2025</span>
+          <div class="tl__card">
+            <h4>Went Real-Time</h4>
+            <p>Shipped AlgoRythms — microservices, a hybrid ML recommender, and synchronized listening rooms. Crossed 200+ DSA problems along the way.</p>
+          </div>
+        </div>
+
+        <div class="tl__item" data-side="right">
+          <span class="tl__year mono">2026</span>
+          <div class="tl__card">
+            <h4>Production Systems</h4>
+            <p>Full Stack Developer Intern at GymSync — live SaaS, real payments, biometric hardware, real users.</p>
+          </div>
+        </div>
+
+        <div class="tl__item" data-side="left">
+          <span class="tl__year mono">2027</span>
+          <div class="tl__card">
+            <h4>Graduation Loading…</h4>
+            <p>B.Tech complete. Building what's next.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TELEMETRY MAP ============ -->
+    <section class="telemetry" id="telemetry" data-section-theme="base">
+      <div class="telemetry__sticky">
+        <div class="telemetry__plane" id="telePlane">
+          <canvas id="mapCanvas" class="telemetry__canvas" aria-hidden="true"></canvas>
+          <div class="telemetry__cross telemetry__cross--v" id="crossV"></div>
+          <div class="telemetry__cross telemetry__cross--h" id="crossH"></div>
+          <i class="telemetry__anchor" id="delhiAnchor"></i>
+        </div>
+        <svg class="telemetry__connector" aria-hidden="true"><line id="connectorLine" x1="0" y1="0" x2="0" y2="0" /></svg>
+        <div class="telemetry__hud mono">
+          <span>—— PORTFOLIO NODE INTERFACE</span>
+          <span class="telemetry__hudlink"><i></i>LINK STABLE · [DEL]</span>
+        </div>
+        <div class="telemetry__panel mono" id="telePanel">
+          <span class="tp__corner tp__corner--tl"></span><span class="tp__corner tp__corner--tr"></span>
+          <span class="tp__corner tp__corner--bl"></span><span class="tp__corner tp__corner--br"></span>
+          <div class="tp__head"><span>ABOUT://</span><span>NODE: DELHI</span></div>
+          <div class="tp__title">T E L E M E T R Y</div>
+          <div class="tp__rows">
+            <p>// ----------------------------------------</p>
+            <p>[ LOCATION ] : NEW DELHI, INDIA</p>
+            <p>[ COORDINATES ] : 28.7041° N / 77.1025° E</p>
+            <p>// ----------------------------------------</p>
+            <p>[ PRINCIPAL ] : PRANJAL_KUMAR · SOFTWARE_DEVELOPER</p>
+            <p>[ EDUCATION ] : DTU · B.TECH_CSE · CLASS_OF_2027</p>
+            <p>// ----------------------------------------</p>
+            <p>[ CURRENT ] : FULL_STACK_INTERN @ GYMSYNC</p>
+            <p>[ STATUS ] : ONLINE · SHIPPING_WEEKLY</p>
+          </div>
+          <a href="#contact" class="tp__btn" data-cursor="hover">● OPEN_CHANNEL//</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact section" id="contact" data-section-theme="base">
+      <p class="contact__pre mono" data-reveal>HAVE AN IDEA?</p>
+      <h2 class="contact__title">
+        <span class="contact__line" data-split>LET'S BUILD</span>
+        <span class="contact__line contact__line--accent" data-split>SOMETHING</span>
+        <span class="contact__line" data-split>EXTRAORDINARY</span>
+      </h2>
+      <a href="mailto:pranjal14805@gmail.com" class="contact__email" data-cursor="hover" data-reveal>pranjal14805@gmail.com</a>
+      <footer class="footer">
+        <div class="footer__links mono">
+          <a href="https://github.com/pranjalkumaraug2003-ops" target="_blank" rel="noopener" data-cursor="hover">GITHUB</a>
+          <a href="https://www.linkedin.com/in/pranjalkumar148/" target="_blank" rel="noopener" data-cursor="hover">LINKEDIN</a>
+          <a href="https://leetcode.com/u/PranjaL2097/" target="_blank" rel="noopener" data-cursor="hover">LEETCODE</a>
+          <a href="https://www.geeksforgeeks.org/profile/pranjal41f8" target="_blank" rel="noopener" data-cursor="hover">GFG</a>
+        </div>
+        <p class="footer__copy mono">© 2026 PRANJAL KUMAR · NEW DELHI</p>
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/animejs@4.0.2/lib/anime.iife.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
